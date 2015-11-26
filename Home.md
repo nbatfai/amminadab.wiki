@@ -11,10 +11,10 @@ Samu requires the installation of the following packages.
 ### Prerequisites for Installation
 
 - C++11 compatible compiler
-- JDK, http://www.oracle.com/technetwork/java/javase/downloads/index.html (for install link-grammar, see the  Troubleshooting/FAQ bellow)
-- opencog/link-grammar, https://github.com/opencog/link-grammar
+- [JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) (for install link-grammar, see the  Troubleshooting/FAQ bellow)
+- [opencog/link-grammar](https://github.com/opencog/link-grammar)
 - Boost (sudo apt-get install libboost-all-dev)
-- PNGwriter, https://github.com/pngwriter/pngwriter (make sure the PNGWRITER_ROOT environment variable is defined and points to the folder where you installed the PNGwriter)
+- [PNGwriter](https://github.com/pngwriter/pngwriter) (make sure the PNGWRITER_ROOT environment variable is defined and points to the folder where you installed the PNGwriter)
 
 ### Installation of related software
 
