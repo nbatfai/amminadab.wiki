@@ -2,7 +2,19 @@
 
 This documentation is based on the version of Samu tagged with ["Judah"](https://github.com/nbatfai/judah). 
 
+Samu can only be run under Unix-like operating system such as GNU/Linux.
+
 ## How to install Samu's descendants on GNU/Linux systems
+
+Samu requires the installation of the following packages.
+
+### Prerequisites for Installation
+
+- C++11 compatible compiler
+- JDK, http://www.oracle.com/technetwork/java/javase/downloads/index.html (for install link-grammar, see - Troubleshooting/FAQ bellow)
+- opencog/link-grammar, https://github.com/opencog/link-grammar
+- Boost (sudo apt-get install libboost-all-dev)
+- PNGwriter, https://github.com/pngwriter/pngwriter (make sure the PNGWRITER_ROOT environment variable is defined and points to the folder where you installed the PNGwriter)
 
 ### Installation of related software
 
